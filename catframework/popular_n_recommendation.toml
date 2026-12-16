@@ -1,0 +1,15 @@
+[WALLY-POPULAR-PACKAGE] = [
+  "https://github.com/evaera/Cmdr",
+  "https://github.com/roblox/roact",
+  "https://github.com/evaera/roblox-lua-promise",
+  "https://github.com/howmanysmall/Janitor"
+]
+
+[RECOMMENDATION] = [
+  "https://github.com/howmanysmall/Janitor",
+  "https://github.com/evaera/roblox-lua-promise",
+  "https://github.com/Data-Oriented-House/LemonSignal",
+  "https://github.com/MadStudioRoblox/ProfileStore",
+  "https://github.com/weenachuangkud/FastCast2",
+  "https://github.com/Fraktality/spr"
+]
